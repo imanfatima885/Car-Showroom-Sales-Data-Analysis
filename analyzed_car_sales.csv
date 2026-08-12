@@ -1,0 +1,31 @@
+Sale ID,Customer Name,Car Brand,Car Model,Car Type,Car Price,Discount,Final Price,Payment Method,Sale Date,Sales Status
+S021,Danish Ahmed,Toyota,Land Cruiser,SUV,42000000,2000000,40000000,Bank Transfer,2026-03-05,Completed
+S027,Hasan Raza,Toyota,Fortuner,SUV,15000000,800000,14200000,Bank Transfer,2026-03-20,Completed
+S009,Omar Farooq,Toyota,Fortuner,SUV,14500000,700000,13800000,Bank Transfer,2026-01-28,Completed
+S030,Komal Shah,KIA,Sorento,SUV,12800000,650000,12150000,Bank Transfer,2026-03-28,Pending
+S014,Laiba Tariq,KIA,Sorento,SUV,12500000,600000,11900000,Card,2026-02-15,Completed
+S013,Saad Butt,Toyota,Hilux,Pickup,11500000,500000,11000000,Bank Transfer,2026-02-12,Completed
+S019,Arham Khan,KIA,Sportage,SUV,8500000,450000,8050000,Bank Transfer,2026-02-28,Completed
+S004,Sara Iqbal,KIA,Sportage,SUV,8200000,400000,7800000,Bank Transfer,2026-01-15,Completed
+S020,Iqra Saleem,Hyundai,Tucson,SUV,7800000,400000,7400000,Card,2026-03-02,Completed
+S005,Usman Ali,Hyundai,Tucson,SUV,7600000,350000,7250000,Card,2026-01-18,Pending
+S015,Usman Shah,Hyundai,Sonata,Sedan,7200000,300000,6900000,Cash,2026-02-18,Completed
+S017,Ali Hassan,Honda,Civic,Sedan,6900000,350000,6550000,Bank Transfer,2026-02-22,Cancelled
+S002,Ayesha Malik,Honda,Civic,Sedan,6800000,300000,6500000,Bank Transfer,2026-01-08,Completed
+S028,Eman Tariq,Honda,BR-V,SUV,6300000,300000,6000000,Card,2026-03-22,Completed
+S012,Hira Aslam,Honda,BR-V,SUV,6200000,250000,5950000,Bank Transfer,2026-02-08,Pending
+S026,Amna Riaz,Hyundai,Elantra,Sedan,6100000,250000,5850000,Bank Transfer,2026-03-18,Completed
+S010,Zainab Shah,Hyundai,Elantra,Sedan,5900000,250000,5650000,Card,2026-02-02,Completed
+S016,Noor Fatima,Toyota,Corolla,Sedan,5300000,180000,5120000,Card,2026-02-20,Completed
+S001,Ali Khan,Toyota,Corolla,Sedan,5200000,200000,5000000,Cash,2026-01-05,Completed
+S022,Anaya Malik,Honda,City,Sedan,5000000,150000,4850000,Cash,2026-03-08,Pending
+S007,Bilal Hassan,Honda,City,Sedan,4900000,120000,4780000,Cash,2026-01-22,Completed
+S024,Mehwish Khan,Toyota,Yaris,Sedan,4800000,100000,4700000,Cash,2026-03-12,Completed
+S006,Fatima Noor,Toyota,Yaris,Sedan,4700000,100000,4600000,Cash,2026-01-20,Completed
+S023,Rehan Akram,Suzuki,Swift,Hatchback,4400000,120000,4280000,Card,2026-03-10,Completed
+S003,Hamza Ahmed,Suzuki,Swift,Hatchback,4300000,150000,4150000,Card,2026-01-12,Completed
+S018,Maham Javed,Suzuki,Cultus,Hatchback,3900000,100000,3800000,Cash,2026-02-25,Completed
+S025,Shahzaib Ali,KIA,Picanto,Hatchback,3700000,70000,3630000,Card,2026-03-15,Cancelled
+S008,Maria Khan,KIA,Picanto,Hatchback,3600000,80000,3520000,Card,2026-01-25,Cancelled
+S029,Mustafa Khan,Suzuki,Alto,Hatchback,2900000,50000,2850000,Cash,2026-03-25,Completed
+S011,Ahmed Raza,Suzuki,Alto,Hatchback,2800000,50000,2750000,Cash,2026-02-05,Completed
